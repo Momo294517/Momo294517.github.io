@@ -197,6 +197,7 @@ cisco/  nas-ad/  ntp-pfsense/
       <li><a href="https://blog.cloudflare.com/" target="_blank" rel="noopener">Blog de Cloudflare</a></li>
       <li><a href="https://www.usenix.org/conferences" target="_blank" rel="noopener">USENIX</a></li>
       <li><a href="https://www.ibm.com/think/topics/global-server-load-balancing" target="_blank" rel="noopener">IBM Think</a></li>
+      <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available/" target="_blank" rel="noopener">AWS</a></li>
     </ul>
 
     <h3 class="sub reveal">Mes outils de veille</h3>
@@ -230,6 +231,29 @@ cisco/  nas-ad/  ntp-pfsense/
         <p>La page détaille le gestionnaire ha-manager : états des services, isolement d'un nœud défaillant par watchdog (fencing), mode maintenance et règles d'affinité entre nœuds et machines.</p>
         <p><strong>Ce que j'en retiens :</strong> la haute disponibilité repose autant sur la configuration (quorum, fencing) que sur le matériel redondant.</p>
         <p><a href="https://pve.proxmox.com/wiki/High_Availability" target="_blank" rel="noopener">Lire la source →</a></p>
+      </article>
+    
+
+      <article class="card reveal">
+        <h3>Proxmox VE 9.2 : équilibreur de charge dynamique</h3>
+        <p class="meta">21 mai 2026 · Proxmox Server Solutions</p>
+        <p>Un équilibreur dynamique place et migre les machines virtuelles selon la charge réelle des nœuds, en respectant les règles de haute disponibilité. Le gestionnaire HA peut aussi être suspendu pendant une maintenance, sans isolement (fencing) des nœuds.</p>
+        <p><strong>Ce que j'en retiens :</strong> la haute disponibilité devient plus automatique, mais elle reste encadrée par des règles que l'administrateur doit définir.</p>
+        <p><a href="https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-2" target="_blank" rel="noopener">Lire la source →</a></p>
+      </article>
+      <article class="card reveal">
+        <h3>Cloudflare : « Code Orange: Fail Small » terminé</h3>
+        <p class="meta">1er mai 2026 · Cloudflare</p>
+        <p>Après plusieurs pannes, Cloudflare déploie ses changements de configuration progressivement, avec retour arrière automatique, et prévoit un mode dégradé quand une configuration est illisible. Les procédures d'urgence couvrent 18 services.</p>
+        <p><strong>Ce que j'en retiens :</strong> une panne vient souvent d'un changement interne mal déployé. Déployer par étapes protège autant que la redondance.</p>
+        <p><a href="https://blog.cloudflare.com/code-orange-fail-small-complete/" target="_blank" rel="noopener">Lire la source →</a></p>
+      </article>
+      <article class="card reveal">
+        <h3>AWS : Elastic Load Balancing for Envoy disponible</h3>
+        <p class="meta">25 novembre 2026 · Amazon Web Services</p>
+        <p>AWS propose un équilibreur de charge géré qui exécute des proxys Envoy sur des instances dédiées, avec correctifs de sécurité appliqués automatiquement, dans 14 régions.</p>
+        <p><strong>Ce que j'en retiens :</strong> la répartition de charge devient un service géré dans le cloud. Je dois quand même savoir la configurer moi-même (HAProxy, Keepalived) en infrastructure installée.</p>
+        <p><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available/" target="_blank" rel="noopener">Lire la source →</a></p>
       </article>
     </div>
   </section>
